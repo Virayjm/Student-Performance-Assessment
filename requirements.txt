@@ -1,0 +1,16 @@
+# To run. pip install -r requirements.txt
+# Runtime Libraries (Essential for the code to run)
+pyspark
+findspark
+pandas
+numpy
+matplotlib
+seaborn
+
+# Development Tools
+notebook
+jupyterlab
+flake8
+black
+nbqa
+pytest
